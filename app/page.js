@@ -1,5 +1,6 @@
 import Sidebar from "@/Component/Sidebar";
 import Header from "@/Component/layout/header";
+import MainSection from "@/Component/mainContent";
 import Head from "next/head";
 
 function App() {
